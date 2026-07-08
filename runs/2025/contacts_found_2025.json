@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "event": "13 Colonies Special Event",
+    "year": 2025,
+    "utc_start": "2025-07-01 13:00:00",
+    "utc_end": "2025-07-08 04:00:00",
+    "db_path": "C:\\Users\\jim\\AppData\\Roaming\\HRDLLC\\HRD Logbook\\HRD My Logbook.mdb",
+    "run_ts": "2026-07-07 00:08:12"
+  },
+  "applicant": {
+    "name": "Jim Giercyk",
+    "callsign": "N2SUB",
+    "address": "124 Birkhall Cir",
+    "city": "Greenville",
+    "state": "SC",
+    "zip": "29605"
+  },
+  "stations": {
+    "K2A": {
+      "selected": [
+        {
+          "call": "K2A",
+          "date": "07/03/2025",
+          "utc": "0312",
+          "freq_mhz": 7.076,
+          "mode": "FT8",
+          "rst_sent": "-02",
+          "band": "40m"
+        }
+      ],
+      "extras": []
+    },
+    "K2B": {
+      "selected": [
+        {
+          "call": "K2B",
+          "date": "07/03/2025",
+          "utc": "0332",
+          "freq_mhz": 3.574,
+          "mode": "FT8",
+          "rst_sent": "+07",
+          "band": "80m"
+        }
+      ],
+      "extras": []
+    },
+    "K2C": {
+      "selected": [
+        {
+          "call": "K2C",
+          "date": "07/03/2025",
+          "utc": "0306",
+          "freq_mhz": 7.049,
+          "mode": "MFSK",
+          "rst_sent": "+05",
+          "band": "40m"
+        }
+      ],
+      "extras": []
+    },
+    "K2D": {
+      "selected": [
+        {
+          "call": "K2D",
+          "date": "07/03/2025",
+          "utc": "0358",
+          "freq_mhz": 7.075,
+          "mode": "FT8",
+          "rst_sent": "-08",
+          "band": "40m"
+        }
+      ],
+      "extras": []
+    },
+    "K2E": {
+      "selected": [
+        {
+          "call": "K2E",
+          "date": "07/03/2025",
+          "utc": "0411",
+          "freq_mhz": 3.574,
+          "mode": "FT8",
+          "rst_sent": "-07",
+          "band": "80m"
+        }
+      ],
+      "extras": []
+    },
+    "K2F": {
+      "selected": [
+        {
+          "call": "K2F",
+          "date": "07/03/2025",
+          "utc": "0427",
+          "freq_mhz": 7.076,
+          "mode": "FT8",
+          "rst_sent": "-01",
+          "band": "40m"
+        }
+      ],
+      "extras": []
+    },
+    "K2G": {
+      "selected": [
+        {
+          "call": "K2G",
+          "date": "07/03/2025",
+          "utc": "1442",
+          "freq_mhz": 14.081,
+          "mode": "MFSK",
+          "rst_sent": "+02",
+          "band": "20m"
+        }
+      ],
+      "extras": []
+    },
+    "K2H": {
+      "selected": [
+        {
+          "call": "K2H",
+          "date": "07/01/2025",
+          "utc": "1511",
+          "freq_mhz": 14.076,
+          "mode": "FT8",
+          "rst_sent": "+02",
+          "band": "20m"
+        }
+      ],
+      "extras": []
+    },
+    "K2I": {
+      "selected": [
+        {
+          "call": "K2I",
+          "date": "07/03/2025",
+          "utc": "0233",
+          "freq_mhz": 7.076,
+          "mode": "FT8",
+          "rst_sent": "+02",
+          "band": "40m"
+        }
+      ],
+      "extras": []
+    },
+    "K2J": {
+      "selected": [
+        {
+          "call": "K2J",
+          "date": "07/03/2025",
+          "utc": "0221",
+          "freq_mhz": 7.076,
+          "mode": "FT8",
+          "rst_sent": "+01",
+          "band": "40m"
+        }
+      ],
+      "extras": []
+    },
+    "K2K": {
+      "selected": [
+        {
+          "call": "K2K",
+          "date": "07/03/2025",
+          "utc": "0151",
+          "freq_mhz": 7.075,
+          "mode": "FT8",
+          "rst_sent": "+12",
+          "band": "40m"
+        }
+      ],
+      "extras": []
+    },
+    "K2L": {
+      "selected": [
+        {
+          "call": "K2L",
+          "date": "07/02/2025",
+          "utc": "2131",
+          "freq_mhz": 7.076,
+          "mode": "FT8",
+          "rst_sent": "+05",
+          "band": "40m"
+        }
+      ],
+      "extras": []
+    },
+    "K2M": {
+      "selected": [
+        {
+          "call": "K2M",
+          "date": "07/02/2025",
+          "utc": "2135",
+          "freq_mhz": 7.076,
+          "mode": "FT8",
+          "rst_sent": "+04",
+          "band": "40m"
+        }
+      ],
+      "extras": []
+    },
+    "WM3PEN": {
+      "selected": [
+        {
+          "call": "WM3PEN",
+          "date": "07/03/2025",
+          "utc": "0229",
+          "freq_mhz": 7.076,
+          "mode": "FT8",
+          "rst_sent": "+10",
+          "band": "40m"
+        }
+      ],
+      "extras": []
+    },
+    "GB13COL": {
+      "selected": [
+        {
+          "call": "GB13COL",
+          "date": "07/03/2025",
+          "utc": "1631",
+          "freq_mhz": 14.08,
+          "mode": "MFSK",
+          "rst_sent": "04",
+          "band": "20m"
+        }
+      ],
+      "extras": []
+    },
+    "TM13COL": {
+      "selected": [],
+      "extras": []
+    }
+  }
+}

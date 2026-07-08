@@ -1,0 +1,70 @@
+[INFO] Starting 13 Colonies logsheet generation for 2025
+[INFO] Template path: C:\13ColoniesLogsheet\inputs\LogSheetTemplate.pdf
+[INFO] Output PDF: C:\13ColoniesLogsheet\13ColoniesLogsheet_N2SUB_2025.pdf
+[INFO] Contacts MD: C:\13ColoniesLogsheet\runs2025\contacts_found_2025.md
+[INFO] Contacts JSON: C:\13ColoniesLogsheet\runs2025\contacts_found_2025.json
+[INFO] Log: C:\13ColoniesLogsheet\logs\run_2025_20260707_000812.log
+[INFO] Event UTC window: 2025-07-01 13:00:00 through 2025-07-08 04:00:00
+[INFO] HRD database path: C:\Users\jim\AppData\Roaming\HRDLLC\HRD Logbook\HRD My Logbook.mdb
+[INFO] Query window UTC: 2025-07-01 13:00:00 through 2025-07-08 04:00:00
+[INFO] Querying HRD Logbook read-only
+[INFO] SQL query: SELECT COL_CALL, COL_TIME_ON, COL_FREQ, COL_MODE, COL_RST_SENT, COL_BAND
+        FROM   TABLE_HRD_CONTACTS_V01
+        WHERE  COL_CALL IN (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+          AND  COL_TIME_ON >= #2025-07-01 13:00:00#
+          AND  COL_TIME_ON <= #2025-07-08 04:00:00#
+        ORDER BY COL_CALL, COL_TIME_ON
+[INFO] Total matching QSOs found: 15
+[WARNING] K2A: 1 contact found, 1 selected
+[WARNING] K2B: 1 contact found, 1 selected
+[WARNING] K2C: 1 contact found, 1 selected
+[WARNING] K2D: 1 contact found, 1 selected
+[WARNING] K2E: 1 contact found, 1 selected
+[WARNING] K2F: 1 contact found, 1 selected
+[WARNING] K2G: 1 contact found, 1 selected
+[WARNING] K2H: 1 contact found, 1 selected
+[WARNING] K2I: 1 contact found, 1 selected
+[WARNING] K2J: 1 contact found, 1 selected
+[WARNING] K2K: 1 contact found, 1 selected
+[WARNING] K2L: 1 contact found, 1 selected
+[WARNING] K2M: 1 contact found, 1 selected
+[WARNING] WM3PEN: 1 contact found, 1 selected
+[WARNING] GB13COL: 1 contact found, 1 selected
+[WARNING] TM13COL: 0 contacts found
+[INFO]   K2A QSO 1: 07/03/2025 0312z 7.076MHz  FT8  RST -02
+[INFO]   K2B QSO 1: 07/03/2025 0332z 3.574MHz  FT8  RST +07
+[INFO]   K2C QSO 1: 07/03/2025 0306z 7.049MHz  MFSK  RST +05
+[INFO]   K2D QSO 1: 07/03/2025 0358z 7.075MHz  FT8  RST -08
+[INFO]   K2E QSO 1: 07/03/2025 0411z 3.574MHz  FT8  RST -07
+[INFO]   K2F QSO 1: 07/03/2025 0427z 7.076MHz  FT8  RST -01
+[INFO]   K2G QSO 1: 07/03/2025 1442z 14.081MHz  MFSK  RST +02
+[INFO]   K2H QSO 1: 07/01/2025 1511z 14.076MHz  FT8  RST +02
+[INFO]   K2I QSO 1: 07/03/2025 0233z 7.076MHz  FT8  RST +02
+[INFO]   K2J QSO 1: 07/03/2025 0221z 7.076MHz  FT8  RST +01
+[INFO]   K2K QSO 1: 07/03/2025 0151z 7.075MHz  FT8  RST +12
+[INFO]   K2L QSO 1: 07/02/2025 2131z 7.076MHz  FT8  RST +05
+[INFO]   K2M QSO 1: 07/02/2025 2135z 7.076MHz  FT8  RST +04
+[INFO]   WM3PEN QSO 1: 07/03/2025 0229z 7.076MHz  FT8  RST +10
+[INFO]   GB13COL QSO 1: 07/03/2025 1631z 14.080MHz  MFSK  RST 04
+[INFO] Writing annual contacts Markdown
+[INFO] Contacts Markdown written: C:\13ColoniesLogsheet\runs2025\contacts_found_2025.md
+[INFO] Writing annual contacts JSON
+[INFO] Contacts JSON written: C:\13ColoniesLogsheet\runs2025\contacts_found_2025.json
+[INFO] Field map entries: 81
+[INFO] Drawing visible PDF — inserting text into page content stream
+[INFO] PDF method: PyMuPDF insert_text() into page content stream
+[INFO] Template: C:\13ColoniesLogsheet\inputs\LogSheetTemplate.pdf
+[INFO] Widgets found in template: 170
+[INFO] Text entries drawn: 81  skipped: 0
+[INFO] XFA reference neutralised in AcroForm dict (xref 732)
+[INFO] Interactive form widgets removed — PDF is now flat
+[INFO] PDF saved: C:\13ColoniesLogsheet\13ColoniesLogsheet_N2SUB_2025.pdf
+[INFO] Verification: output PDF exists (C:\13ColoniesLogsheet\13ColoniesLogsheet_N2SUB_2025.pdf)
+[INFO] Verification: PDF size OK (358 KB)
+[INFO] Verification: original template is unchanged
+[INFO] Verification: 10/10 sampled values visible in rendered page text — PDF content confirmed
+[INFO] Render verification PASSED
+[INFO] Opening PDF with Adobe Reader or default PDF viewer
+[INFO] Opening PDF with Adobe: C:\Program Files\Adobe\Acrobat DC\Acrobat\Acrobat.exe
+[INFO] Completed successfully — C:\13ColoniesLogsheet\13ColoniesLogsheet_N2SUB_2025.pdf
+[INFO] Run log: C:\13ColoniesLogsheet\logs\run_2025_20260707_000812.log
